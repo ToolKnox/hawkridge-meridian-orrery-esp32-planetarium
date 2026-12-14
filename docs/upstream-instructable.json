@@ -1,0 +1,820 @@
+{
+    "favorites": 85,
+    "featureFlag": true,
+    "keywords": [],
+    "commentingEnabled": true,
+    "urlString": "Meridian-Orrery",
+    "downloadUrl": "https://content.instructables.com/FR0/CP8K/MPPQ3DQD/FR0CP8KMPPQ3DQD.jpg",
+    "publishDate": "2026-04-25 15:10:25.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Meridian-Orrery/",
+    "title": "The Meridian Orrery: a Simple 3D Printed Solar System With a Working Moon",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p><br><\/p><p><br><\/p><ol><li data-list=\"bullet\">ball head pins for the planets<\/li><li data-list=\"bullet\">superglue<\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005006096717048.html\" rel=\"nofollow noopener noreferrer\">esp32C3 super mini<\/a><\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005007812655631.html\" rel=\"nofollow noopener noreferrer\">stepper moto<\/a>r with gearbox (1:603 recommended, 1:236 optional)<\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005006953311392.html\" rel=\"nofollow noopener noreferrer\">tmc2209<\/a> stepper motor controller<\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005010435620715.html\" rel=\"nofollow noopener noreferrer\">DS3231<\/a> real time clock<\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005007037531635.html\" rel=\"nofollow noopener noreferrer\">reed switch<\/a><\/li><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/1005009707183530.html\" rel=\"nofollow noopener noreferrer\">magnet<\/a> 2x5 mm (note that I used rare earth metal ones, but couldn't find the exact item anymore. I guess these are strong enough as they only have to activate the tiny reed switch)<\/li><li data-list=\"bullet\">Small ball (1.5 mm or 2 mm, for the Moon - I used a ball bearing)<\/li><li data-list=\"bullet\">soldering iron<\/li><li data-list=\"bullet\">3d printer<\/li><li data-list=\"bullet\">sanding paper (I used 150, 240, 320 and 400 grit)<\/li><\/ol><p><br><\/p><p>The magnet and reed switch help the system find its starting position more quickly. You can leave them out, but they are required if you want the Moon mechanism to work correctly.<\/p><p>If you decide not to include the Moon, simply do not print the small Moon gear. The rest of the system and software will work fine for the planets alone.<\/p><p>For the stepper motor there are two options, one with a 1:603 ratio and one with a 1:236 ratio. I recommend the 1:603 as it is much stronger. The 1:236 version has the advantage of being faster, which is useful for demonstrations, but it is only just strong enough and requires very smooth prints and low friction.<\/p><p>If reliability is your priority, use the 1:603 motor. If you want faster visible movement and are confident in your print quality, the 1:236 motor is a good alternative.<\/p><p>Before building it, it helps to understand the idea behind the mechanism.<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FKHHU17MPPQ3DP9.jpg",
+        "modifiedDate": "2026-05-31 04:09:55.0",
+        "width": 2135,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FR0/CP8K/MPPQ3DQD/FR0CP8KMPPQ3DQD.jpg",
+        "imageNotes": [],
+        "id": "FR0CP8KMPPQ3DQD",
+        "height": 1779
+    },
+    "maxStepsAllowed": 151,
+    "id": "EFHGYTUMNGJWQ1Y",
+    "editVersion": 1776,
+    "views": 14301,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "Penolopy Bulnick",
+    "comments": 45,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F8O/KE8J/MLH7VP7X/F8OKE8JMLH7VP7X.jpg",
+        "urlString": "history26",
+        "bannerUrl": "https://content.instructables.com/F8O/KE8J/MLH7VP7X/F8OKE8JMLH7VP7X.jpg",
+        "bannerFileId": "F8OKE8JMLH7VP7X",
+        "title": "Making History",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 1,
+        "prizeCount": 32,
+        "bannerUrlLarge": "https://content.instructables.com/F8O/KE8J/MLH7VP7X/F8OKE8JMLH7VP7X.jpg",
+        "prizeLevel": "Judges Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerBody": "Contest",
+        "bannerUrlSmall": "https://content.instructables.com/F8O/KE8J/MLH7VP7X/F8OKE8JMLH7VP7X.jpg",
+        "hasAppleProducts": false,
+        "id": "VG9W660MLH7VP81",
+        "state": "closed",
+        "deadline": "2026-05-11 23:59:00",
+        "bannerHeadline": "",
+        "startDate": "2026-03-16 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "website": {
+            "title": "Visit my channel to see more",
+            "url": "https://www.youtube.com/@illusionmanager"
+        },
+        "downloadUrl": "https://content.instructables.com/FS4/0404/MGJQ3W2K/FS40404MGJQ3W2K.jpg",
+        "about": "",
+        "id": "MTG86Z4LE6CSKD1",
+        "screenName": "illusionmanager",
+        "isAdmin": false,
+        "followersCount": 91,
+        "recent": [
+            {
+                "urlString": "Christmas-Snow",
+                "downloadUrl": "https://content.instructables.com/FEA/8C0V/MX50XGOJ/FEA8C0VMX50XGOJ.jpg",
+                "title": "Interactive Christmas Snow: : Catching Snowflakes With a Projector and a Webcam"
+            },
+            {
+                "urlString": "Gregorian-Candle-Timer",
+                "downloadUrl": "https://content.instructables.com/F9V/7PW3/MWMEL77A/F9V7PW3MWMEL77A.png",
+                "title": "Gregorian Candle Timer"
+            },
+            {
+                "urlString": "Gear-Cutting",
+                "downloadUrl": "https://content.instructables.com/F79/I2AO/MKZYXCNP/F79I2AOMKZYXCNP.jpg",
+                "title": "Gear Cutting on Snapmaker 2.0"
+            },
+            {
+                "urlString": "Moon-Clock",
+                "downloadUrl": "https://content.instructables.com/FO0/RXND/MI4YCSNF/FO0RXNDMI4YCSNF.jpg",
+                "title": "Moon Clock"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 333,
+            "files": [{
+                "image": true,
+                "embedHtmlCode": "<iframe allowfullscreen frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/yZWWDG4Uw-U?feature=oembed\" title=\"The Meridian Orrery - a 3D Printed Solar System With a Working Moon\" width=\"1024\" referrerpolicy=\"strict-origin-when-cross-origin\"><\/iframe>",
+                "embedType": "VIDEO",
+                "name": "The Meridian Orrery - a 3D Printed Solar System With a Working Moon",
+                "modifiedDate": "2026-04-23 05:11:00.0",
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FGO/OZQ9/MOAEI2M4/FGOOZQ9MOAEI2M4.jpg",
+                "imageNotes": [],
+                "id": "FGOOZQ9MOAEI2M4",
+                "embedResourceUrl": "https://www.youtube.com/watch?v=yZWWDG4Uw-U",
+                "embedHost": "YouTube",
+                "embedAuthor": "Illusionmanager"
+            }],
+            "showUrl": "/Meridian-Orrery/",
+            "id": "SPS030NMNGJWYGZ",
+            "title": "The Meridian Orrery: a Simple 3D Printed Solar System With a Working Moon",
+            "body": "<p>For most of history, models of the solar system were complex machines with countless gears. This one takes a different approach. It is an exercise in simplicity. <\/p><p>The Meridian Orrery is the simplest fully functional 3D-printed orrery, or planetarium I have designed so far. It shows all eight planets, and even includes a working Moon orbiting the Earth.<\/p><p>Once per night, the mechanism performs a short sequence of precise clockwise and counterclockwise movements to bring every planet and the Moon into their correct positions. The system is driven by a small stepper motor and controlled by an ESP32 running a very precise astronomical simulation.<\/p><p>A built-in real-time clock allows the device to calculate planetary positions locally, without any internet connection. Earlier versions relied on WiFi and external data sources such as NASA, but this design runs entirely on its own.<\/p><p>To build it, you only need a 3D printer, a soldering iron, some super glue, and sandpaper.<\/p><p>A simple mechanism, with a surprisingly accurate result.<\/p><p><br><\/p><h3>A Short History<\/h3><p><br><\/p><p>During the Enlightenment, devices such as orreries and planetaria became popular because they made abstract ideas about the universe tangible. Thinkers such as Newton and Kepler had shown that the motion of the planets could be explained by universal physical laws rather than tradition or theology. Orreries translated those laws into visible, mechanical motion.<\/p><p>They demonstrated how planets orbited the Sun in a predictable way. For a society increasingly interested in reason and empirical observation, these instruments provided a clear, almost self-evident proof that the universe operated according to consistent principles.<\/p><p>At the same time, orreries were also objects of education and status. Wealthy patrons and institutions used them to showcase intellectual sophistication and alignment with Enlightenment values such as curiosity, science, and progress. Public lectures often featured demonstrations with these devices, turning complex astronomy into something accessible and engaging.<\/p><p>In that sense, orreries were not just scientific tools, but also cultural symbols of a shift toward a rational and mechanistic understanding of the world.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 272,
+            "files": [],
+            "showUrl": "/Meridian-Orrery/step1/How-Does-It-Work/",
+            "id": "SC86SYDMODBJ7KB",
+            "title": "How Does It Work",
+            "body": "<p>All the rings can rotate freely. Each ring has a small tab on the inside and one on the outside. Mercury is attached directly to the motor. When it starts rotating, its outer tab eventually engages the inner tab of the Venus ring, pushing it along. Shortly after, Venus engages Earth, and so on, until all planets and the zodiac ring are moving together.<\/p><p>A magnet in one of the rings, together with a reed switch below it, defines an exact reference position. When this position is detected, all planets are aligned with the vernal equinox (21 March).<\/p><p>Once this point is reached, the motor reverses direction and begins placing the planets. It first rotates until Neptune reaches its correct position. Then it reverses again to set Uranus, and continues this process step by step until all planets are in place.<\/p><p>The Moon is handled differently.<\/p><p>It has a small gear with 6 teeth running inside a ring with 66 teeth. When the Earth ring moves, the Moon rotates around it. With this ratio of 1:11, a full rotation of the Earth causes the Moon to end up in exactly the same location. In other words, when the system has calculated the Earth's rotation, it also knows where the Moon would end up.<\/p><p>This is not yet the position where the Moon is in reality. To fix this, immediately after finding the equinox, the system rotates the whole zodiac and all the planets with it (a.k.a. the whole universe) a little bit further. This causes the Moon to rotate just enough extra to make sure it ends up in the correct location.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step1/How-Does-It-Work/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 386,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F7J/G1AJ/MO360NWM/forge-derivs/a45a7b031/bottom_plate.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "bottom_plate.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:50:25.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FQY/YZZE/MO360FJI/FQYYZZEMO360FJI.png",
+                        "imageNotes": [],
+                        "id": "FQYYZZEMO360FJI",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "bottom_plate.stl",
+                    "modifiedDate": "2026-04-17 14:20:06.0",
+                    "downloadUrl": "https://content.instructables.com/F7J/G1AJ/MO360NWM/F7JG1AJMO360NWM.stl",
+                    "id": "F7JG1AJMO360NWM",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F7J/G1AJ/MO360NWM/F7JG1AJMO360NWM.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FRX/GD6S/MO360NWP/forge-derivs/268859f31/electronics2.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "electronics2.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:50:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FDN/F0I4/MO360HTZ/FDNF0I4MO360HTZ.png",
+                        "imageNotes": [],
+                        "id": "FDNF0I4MO360HTZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "electronics2.stl",
+                    "modifiedDate": "2026-04-17 14:20:08.0",
+                    "downloadUrl": "https://content.instructables.com/FRX/GD6S/MO360NWP/FRXGD6SMO360NWP.stl",
+                    "id": "FRXGD6SMO360NWP",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FRX/GD6S/MO360NWP/FRXGD6SMO360NWP.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F1Y/UTY6/MO360NX2/forge-derivs/462402e41/venus.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "venus.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:39.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FIN/GW6W/MO360JVF/FINGW6WMO360JVF.png",
+                        "imageNotes": [],
+                        "id": "FINGW6WMO360JVF",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "venus.stl",
+                    "modifiedDate": "2026-04-17 14:27:15.0",
+                    "downloadUrl": "https://content.instructables.com/F1Y/UTY6/MO360NX2/F1YUTY6MO360NX2.stl",
+                    "id": "F1YUTY6MO360NX2",
+                    "embedResourceUrl": "https://content.instructables.com/F1Y/UTY6/MO360NX2/F1YUTY6MO360NX2.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F5R/SE7P/MO360NX7/forge-derivs/ae8ec1c41/earth.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "earth.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:47.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4F/GRFI/MO360HT9/F4FGRFIMO360HT9.png",
+                        "imageNotes": [],
+                        "id": "F4FGRFIMO360HT9",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "earth.stl",
+                    "modifiedDate": "2026-04-17 14:27:15.0",
+                    "downloadUrl": "https://content.instructables.com/F5R/SE7P/MO360NX7/F5RSE7PMO360NX7.stl",
+                    "id": "F5RSE7PMO360NX7",
+                    "embedResourceUrl": "https://content.instructables.com/F5R/SE7P/MO360NX7/F5RSE7PMO360NX7.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F76/PPU7/MO360NX8/forge-derivs/217db1b21/mars.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "mars.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:50.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FRP/SBES/MO3630T6/FRPSBESMO3630T6.png",
+                        "imageNotes": [],
+                        "id": "FRPSBESMO3630T6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "mars.stl",
+                    "modifiedDate": "2026-04-17 14:27:16.0",
+                    "downloadUrl": "https://content.instructables.com/F76/PPU7/MO360NX8/F76PPU7MO360NX8.stl",
+                    "id": "F76PPU7MO360NX8",
+                    "embedResourceUrl": "https://content.instructables.com/F76/PPU7/MO360NX8/F76PPU7MO360NX8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F9L/X932/MO360NXK/forge-derivs/b57c93e91/jupiter.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "jupiter.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4I/XB3E/MO360HTA/F4IXB3EMO360HTA.png",
+                        "imageNotes": [],
+                        "id": "F4IXB3EMO360HTA",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "jupiter.stl",
+                    "modifiedDate": "2026-04-17 14:27:17.0",
+                    "downloadUrl": "https://content.instructables.com/F9L/X932/MO360NXK/F9LX932MO360NXK.stl",
+                    "id": "F9LX932MO360NXK",
+                    "embedResourceUrl": "https://content.instructables.com/F9L/X932/MO360NXK/F9LX932MO360NXK.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBC/7MFQ/MO360NXL/forge-derivs/b3fd07131/saturn.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "saturn.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:50:23.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FHK/PSB6/MO360HTY/FHKPSB6MO360HTY.png",
+                        "imageNotes": [],
+                        "id": "FHKPSB6MO360HTY",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "saturn.stl",
+                    "modifiedDate": "2026-04-17 14:27:18.0",
+                    "downloadUrl": "https://content.instructables.com/FBC/7MFQ/MO360NXL/FBC7MFQMO360NXL.stl",
+                    "id": "FBC7MFQMO360NXL",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FBC/7MFQ/MO360NXL/FBC7MFQMO360NXL.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FT4/FPHP/MO360NY1/forge-derivs/ed2fb30e1/uranus.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "uranus.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:50:23.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FA1/8EO3/MO3639BZ/FA18EO3MO3639BZ.png",
+                        "imageNotes": [],
+                        "id": "FA18EO3MO3639BZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "uranus.stl",
+                    "modifiedDate": "2026-04-17 14:27:19.0",
+                    "downloadUrl": "https://content.instructables.com/FT4/FPHP/MO360NY1/FT4FPHPMO360NY1.stl",
+                    "id": "FT4FPHPMO360NY1",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FT4/FPHP/MO360NY1/FT4FPHPMO360NY1.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FB2/IE0H/MO360NYB/forge-derivs/63e88fb51/neptune.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "neptune.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F50/BOCB/MO360EEK/F50BOCBMO360EEK.png",
+                        "imageNotes": [],
+                        "id": "F50BOCBMO360EEK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "neptune.stl",
+                    "modifiedDate": "2026-04-17 14:27:20.0",
+                    "downloadUrl": "https://content.instructables.com/FB2/IE0H/MO360NYB/FB2IE0HMO360NYB.stl",
+                    "id": "FB2IE0HMO360NYB",
+                    "embedResourceUrl": "https://content.instructables.com/FB2/IE0H/MO360NYB/FB2IE0HMO360NYB.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F64/RS05/MO360NYM/forge-derivs/e5af1ff81/saturn-rings.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "saturn-rings.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:50:22.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FBQ/49XR/MO360O8K/FBQ49XRMO360O8K.png",
+                        "imageNotes": [],
+                        "id": "FBQ49XRMO360O8K",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "saturn-rings.stl",
+                    "modifiedDate": "2026-04-17 14:27:21.0",
+                    "downloadUrl": "https://content.instructables.com/F64/RS05/MO360NYM/F64RS05MO360NYM.stl",
+                    "id": "F64RS05MO360NYM",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F64/RS05/MO360NYM/F64RS05MO360NYM.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FUM/5RBJ/MO360NYY/forge-derivs/623d45321/gear6.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "gear6.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-17 14:27:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FKU/LBI0/MO360EEL/FKULBI0MO360EEL.png",
+                        "imageNotes": [],
+                        "id": "FKULBI0MO360EEL",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "gear6.stl",
+                    "modifiedDate": "2026-04-17 14:27:22.0",
+                    "downloadUrl": "https://content.instructables.com/FUM/5RBJ/MO360NYY/FUM5RBJMO360NYY.stl",
+                    "id": "FUM5RBJMO360NYY",
+                    "embedResourceUrl": "https://content.instructables.com/FUM/5RBJ/MO360NYY/FUM5RBJMO360NYY.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTS/YJRN/MO3IRIV5/forge-derivs/d417751a1/zodiac.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "zodiac.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-04-20 01:42:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FVY/ATFA/MO3IRIVJ/FVYATFAMO3IRIVJ.png",
+                        "imageNotes": [],
+                        "id": "FVYATFAMO3IRIVJ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "zodiac.stl",
+                    "modifiedDate": "2026-04-20 01:42:26.0",
+                    "downloadUrl": "https://content.instructables.com/FTS/YJRN/MO3IRIV5/FTSYJRNMO3IRIV5.stl",
+                    "id": "FTSYJRNMO3IRIV5",
+                    "embedResourceUrl": "https://content.instructables.com/FTS/YJRN/MO3IRIV5/FTSYJRNMO3IRIV5.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "printing-grooves.gif",
+                    "modifiedDate": "2026-04-23 15:16:07.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5C/EM60/MOAEILYR/F5CEM60MOAEILYR.gif",
+                    "imageNotes": [],
+                    "id": "F5CEM60MOAEILYR",
+                    "height": 450
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FXB/CV6D/MOKJOOZC/forge-derivs/f5cef16b1/mercury.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "mercury.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-05-02 11:13:59.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6W/IJPO/MOKJPDCB/F6WIJPOMOKJPDCB.png",
+                        "imageNotes": [],
+                        "id": "F6WIJPOMOKJPDCB",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "mercury.stl",
+                    "modifiedDate": "2026-05-02 11:13:42.0",
+                    "downloadUrl": "https://content.instructables.com/FXB/CV6D/MOKJOOZC/FXBCV6DMOKJOOZC.stl",
+                    "id": "FXBCV6DMOKJOOZC",
+                    "embedResourceUrl": "https://content.instructables.com/FXB/CV6D/MOKJOOZC/FXBCV6DMOKJOOZC.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FLZ/PX8C/MOKJOU7J/forge-derivs/189bf0b81/bottom-lid.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "bottom-lid.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-05-03 14:57:04.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F9R/2LCQ/MOKJRL2U/F9R2LCQMOKJRL2U.png",
+                        "imageNotes": [],
+                        "id": "F9R2LCQMOKJRL2U",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "bottom-lid.stl",
+                    "modifiedDate": "2026-05-03 14:56:48.0",
+                    "downloadUrl": "https://content.instructables.com/FLZ/PX8C/MOKJOU7J/FLZPX8CMOKJOU7J.stl",
+                    "id": "FLZPX8CMOKJOU7J",
+                    "embedResourceUrl": "https://content.instructables.com/FLZ/PX8C/MOKJOU7J/FLZPX8CMOKJOU7J.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step2/Printing/",
+            "id": "SWPC8NOMNXKIIPE",
+            "title": "Printing",
+            "body": "<p>For the best visual result, print all planetary rings and the zodiac ring in their default orientation and enable ironing. The zodiac ring would be easier to print flipped upside down, but that produces a different surface finish. I chose a consistent ironed top surface instead.<\/p><p>To make this work, the zodiac model includes a strange intermediate layer on the inside surface. It may look unusual, but it prevented my slicer from starting with an unsupported inner wall. Print it with a layer thickness of 0.16 mm and a first layer thickness of 0.22 mm.<\/p><p>The zodiac ring requires support. All other rings are designed to print with minimal support, only under the small tabs.<\/p><p>The central Mercury assembly includes pre-modeled support. This avoids slicer-generated support inside the motor axle hole, which would otherwise be difficult to remove cleanly.<\/p><p>The Earth ring needs additional support at the hole for the small Moon gear. This support can be difficult to remove, and you may need a file to clean up the opening afterward.<\/p><p>Print the Venus and Earth rings at 100 percent infill. The added mass helps them stay properly seated in their grooves.<\/p><p>The small tabs on each ring are pretty sturdy. <strong><u>In your slicer make sure you don't have any seams at the position of the tabs<\/u><\/strong>, as that might weaken them.<\/p><p>The small Moon gear prints best with a 0.2 mm nozzle. If you only have a 0.4 mm nozzle, set the line width to 0.33 mm. This is generally not recommended, but in this case it is a very good idea and it worked great for me. (look at the different way it sliced the gear with 0.4mm and with 0.33mm line width to see why)<\/p><p>The planetary rings and zodiac require a lot of sanding. Not only to look good, but also to run very smoothly. I used grit 150, 240, 320 and for the final finish 400. Make sure you get rid of z-seams, elephant's foot, etc. It helps when you set the Initial Layer Horizontal Expansion (or what ever it is called in your slicer) to -0.3 mm.<\/p><p>When you put a ring inside its groove and give it a push, it should be able to rotate by itself for at least two full rotations. If it doesn't, keep sanding.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step2/Printing/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 230,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "earth.jpg",
+                    "modifiedDate": "2026-04-25 14:21:49.0",
+                    "width": 4080,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F48/HMZL/MODBIYBZ/F48HMZLMODBIYBZ.jpg",
+                    "imageNotes": [],
+                    "id": "F48HMZLMODBIYBZ",
+                    "height": 3072
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "planets.jpg",
+                    "modifiedDate": "2026-04-25 05:34:52.0",
+                    "width": 4080,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOF/FU9J/MODBIG7R/FOFFU9JMODBIG7R.jpg",
+                    "imageNotes": [],
+                    "id": "FOFFU9JMODBIG7R",
+                    "height": 3072
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step3/Assembly/",
+            "id": "SGPNCF7MO360OEN",
+            "title": "Assembly",
+            "body": "<p>To reduce the need for support, the base is split into two parts: bottom_plate.stl and electronics.stl. First insert the motor axle through the hole in the bottom plate. This helps align both parts correctly. Once aligned, glue them together using a small amount of super glue.<\/p><p>For the planets I cut some ball head pins to about 7 mm length. Print Saturn-rings.stl in a different color and slide it around one of the pins. Use a drop of super glue on the back to hold them in place. For the Earth I used a dark blue ball head pin and glued a 1.5 mm ball bearing onto its side, representing the moon.<\/p><p>Use a file to make a nice smooth opening for the gear that rotates the moon. The pin goes through the top hole, the small gear and into a not very deep hole to stabilize the axle. Don't glue the gear to the axle, it should be a friction fit. This is done so you can calibrate the orientation of the Moon. If needed, use a small drill to make sure it is free. Check if it can rotate freely and easily in its groove.<\/p><p>The 2 mm magnet goes into the bottom hole of the ring that holds Saturn.<\/p><p>For the Sun, you can use another ball head pin, but I chose to use an earring instead.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step3/Assembly/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 124,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "inside.jpg",
+                    "modifiedDate": "2026-04-25 14:23:12.0",
+                    "width": 4080,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEN/K423/MODBIYHZ/FENK423MODBIYHZ.jpg",
+                    "imageNotes": [],
+                    "id": "FENK423MODBIYHZ",
+                    "height": 3072
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "schematic.png",
+                    "modifiedDate": "2026-04-25 04:43:42.0",
+                    "width": 1235,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSC/JPDK/MODBIFPS/FSCJPDKMODBIFPS.png",
+                    "imageNotes": [],
+                    "id": "FSCJPDKMODBIFPS",
+                    "height": 828
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step4/Electronics/",
+            "id": "S48FD33MNGJWYH0",
+            "title": "Electronics",
+            "body": "<p>The wiring is pretty straightforward. Remove the pin header and connectors from the Real-Time Clock DS3231 and from the stepper motor controller TMC2209. Then follow the wiring diagram shown above.<\/p><p>The Reed switch fits into the small opening underneath the screw hole on the right side in the picture. Make sure its wires are long enough. When the magnet in Saturn\u2019s ring passes over the reed switch, it closes. This gives the system a precise reference position (zero point).<\/p><p>In order to get maximum power to the motor, rotate the variable resistor on the TMC2209 counter clockwise.<\/p><p>Before using some hot glue to keep the motor and electronics in place, it is best to test everything first using the software in the next step.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step4/Electronics/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 294,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino-ide-preferences.png",
+                    "modifiedDate": "2026-04-25 13:08:28.0",
+                    "width": 1875,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F22/H8Z8/MODBIVFO/F22H8Z8MODBIVFO.png",
+                    "imageNotes": [],
+                    "id": "F22H8Z8MODBIVFO",
+                    "height": 1162
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "arduino-ide-library.png",
+                    "modifiedDate": "2026-04-25 13:08:26.0",
+                    "width": 1875,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA7/51P6/MODBIVFN/FA751P6MODBIVFN.png",
+                    "imageNotes": [],
+                    "id": "FA751P6MODBIVFN",
+                    "height": 1162
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "meridian_orrery-instructable.ino",
+                    "modifiedDate": "2026-05-05 09:49:47.0",
+                    "downloadUrl": "https://content.instructables.com/F1U/Y07S/MOKJPUID/F1UY07SMOKJPUID.ino",
+                    "id": "F1UY07SMOKJPUID"
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step5/Software/",
+            "id": "S0X4XZUMO7G02Q1",
+            "title": "Software",
+            "body": "<p>Let's get to the exciting part - programming! To get started, you'll need to download the Arduino IDE (<a href=\"https://wiki-content.arduino.cc/en/software/\" rel=\"nofollow noopener noreferrer\">https://wiki-content.arduino.cc/en/software/<\/a>) and connect your ESP32 to your computer with a USB cable.<\/p><p>Once you've installed Arduino IDE, go to File/Preferences and add \"https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json\" to the line after \"Additional boards manager URLs.\" Then select \"ESP32C3 Dev Module\" as your processor and specify the USB com port your device is connected to.<\/p><p>To get your Meridian Orrery up and running, you'll need to install the RTClib from Adafruit libraries. You should do that directly from the Arduino IDE.<\/p><p>In the Arduino IDE under Tools set USB CDC on boot to \"enabled\".<\/p><p>Once you've installed the necessary library, download the <a href=\"https://content.instructables.com/F1U/Y07S/MOKJPUID/F1UY07SMOKJPUID.ino\" rel=\"noopener noreferrer\">Meridian_orrery.ino<\/a> file below and open it in Arduino IDE. You might want to read the comments near the beginning of the file.<\/p><p>Open the Serial Monitor in the Arduino IDE and set the baud rate to 115200.<\/p><p>Next, compile the code and send it to your orrery through the USB connection.<\/p><p>After uploading, the orrery will immediately start running.<\/p><p>It will take a couple of minutes to complete its initial sequence of rotations. When it finishes, it is ready to receive commands over the serial monitor.<\/p><p>Use 'h' to ask for help on how to use the commands. First you might check the time and date. Use the 'd' command to do so. Using some compiler magic, it should already be set correctly.<\/p><p>Next use 'r', it should do clockwise rotations. After at most 9 revolutions it will stop. If it went counterclockwise, switch the values of #define CLOCKWISE and #define COUNTERCLOCKWISE in the beginning of the program.<\/p><p>If the motor doesn't run but does make some noise, you might want to increase the value of PULSE_TIME (try 100).<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step5/Software/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 189,
+            "files": [],
+            "showUrl": "/Meridian-Orrery/step6/Putting-It-All-Together/",
+            "id": "SBZTCLIMODBIVGO",
+            "title": "Putting It All Together",
+            "body": "<p>Once everything works, put it together as shown in the <a href=\"https://www.youtube.com/watch?v=yZWWDG4Uw-U\" rel=\"nofollow noopener noreferrer\">video<\/a> earlier. For each ring, slide the side with the tabs in first. You may need to rotate the zodiac ring slightly before it drops into place.<\/p><p>Now you are ready to calibrate the moon. This needs to be done once after assembling the rings. The fastest way is to send the 'r' command. It will rotate and grab all planets and the zodiac. After about 6 rounds or less, on the console in the Arduino IDE you should see the message \"zero detected\", which means it has seen the magnet. Without the magnet being detected, the Moon mechanism will not work correctly, but the rest of the orrery will.<\/p><p>When the command is finished, hold the Earth ring in place and rotate the Moon (on its friction fit) so it points directly at the Sun (New Moon). That's it.<\/p><p>If you ever need to re-calibrate, without a computer connection, just wait for a full Moon or New Moon and do the same: hold the Earth ring in place and rotate the Moon to match the real Moon\u2019s phase.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step6/Putting-It-All-Together/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 235,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "orrery.jpg",
+                    "modifiedDate": "2026-04-27 15:00:20.0",
+                    "width": 3984,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKX/TQ8A/MODBKRTI/FKXTQ8AMODBKRTI.jpg",
+                    "imageNotes": [],
+                    "id": "FKXTQ8AMODBKRTI",
+                    "height": 2953
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "decoration-planets.png",
+                    "modifiedDate": "2026-04-25 13:19:55.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FII/7TE2/MODBIVU5/FII7TE2MODBIVU5.png",
+                    "imageNotes": [],
+                    "id": "FII7TE2MODBIVU5",
+                    "height": 2400
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "decoration-zodiac.png",
+                    "modifiedDate": "2026-04-25 13:20:00.0",
+                    "width": 2400,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFH/DRRV/MODBIVUW/FFHDRRVMODBIVUW.png",
+                    "imageNotes": [],
+                    "id": "FFHDRRVMODBIVUW",
+                    "height": 2400
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step7/Decoration/",
+            "id": "SD1E9V3MODBIVGP",
+            "title": "Decoration",
+            "body": "<p>My 3D printer is a 3-in-1 Snapmaker machine, which allows me to replace the print head with an IR laser. I used this to engrave the names of the zodiac on the outer ring, along with tick marks every 10 degrees. The inner rings were labeled with the names of the planets. If you have an IR laser, you can use the images above. You need to scale them to 120mm square so they match the size of the orrery. The tick marks are on purpose a bit too long, so when engraving the zodiac with the laser, be sure to first remove Neptune's ring.<\/p><p>I realize most people won\u2019t have access to a laser module, so you will need to find your own solution. Perhaps you can use a set of these <a href=\"http://aliexpress.com/item/1005011874001793.html\" rel=\"nofollow noopener noreferrer\">Zodiac beads<\/a> or <a href=\"http://aliexpress.com/item/32854804220.html\" rel=\"nofollow noopener noreferrer\">these<\/a> or you could print some as I did for my much more complicated <a href=\"https://www.instructables.com/Astronomical-Clock-1/\" rel=\"noopener noreferrer\">astronomical clock<\/a>.<\/p><p>It might be helpful to get the correct placement by first pressing 'r', which resets the orrery. When it is done, all the planets should be at the line between Aries and Pisces. This is the equinox (21 March) and is generally used as 0 in astronomy. To get 10 degrees divisions you can enter '-10' repeatedly and mark the spots.<\/p><p>This step is intentionally flexible. The decoration is what gives your orrery its character, so it is worth taking your time here.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step7/Decoration/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 67,
+            "files": [],
+            "showUrl": "/Meridian-Orrery/step8/Final-Thoughts/",
+            "id": "SLNFFWLMODBIVGQ",
+            "title": "Final Thoughts.",
+            "body": "<p>That's it. Once a day, the orrery springs to life and sets the planets and Moon to their correct positions.<\/p><p><br><\/p><p>If you build one, I'd love to see it.<\/p><p>If you enjoyed following along with these instructions, please consider subscribing to my channel on YouTube at <a href=\"http://youtube.com/@illusionmanager\" rel=\"nofollow noopener noreferrer\">youtube.com/@illusionmanager<\/a> or showing your support by buying me a coffee at <a href=\"https://ko-fi.com/illusionmanager\" rel=\"nofollow noopener noreferrer\">https://ko-fi.com/illusionmanager<\/a>. Thank you for joining me on this fun project!<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step8/Final-Thoughts/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 195,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "touch.gif",
+                    "modifiedDate": "2026-05-05 10:24:21.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F62/C7UV/MOKJPWWH/F62C7UVMOKJPWWH.gif",
+                    "imageNotes": [],
+                    "id": "F62C7UVMOKJPWWH",
+                    "height": 450
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "schematic touch.png",
+                    "modifiedDate": "2026-05-05 14:35:46.0",
+                    "width": 1283,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTT/CJNT/MOKJQ06R/FTTCJNTMOKJQ06R.png",
+                    "imageNotes": [],
+                    "id": "FTTCJNTMOKJQ06R",
+                    "height": 828
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step9/Upgrade-1-Touch/",
+            "id": "SFOXOCOMOKJPNC3",
+            "title": "Upgrade #1... Touch",
+            "body": "<p>After publishing this Instructable, someone asked if the orrery could show its motion during the day instead of only in the middle of the night. That turned out to be an easy change, but it also made me realize that people simply want to see it move on demand.<\/p><p>So I added a small touch sensor and used a metal (\"gold\") earring as the Sun, both of which I already had lying around.<\/p><p><strong>Supplies<\/strong><\/p><ol><li data-list=\"bullet\"><a href=\"http://aliexpress.com/item/4000540638639.html\" rel=\"nofollow noopener noreferrer\">TTP223<\/a> touch sensor<\/li><li data-list=\"bullet\">\"Gold\" <a href=\"http://aliexpress.com/item/1000006279868.html\" rel=\"nofollow noopener noreferrer\">earring<\/a> (I used an 8 mm one, but there are plenty of similar options available)<\/li><\/ol><p><strong>Construction<\/strong><\/p><p>Replace the existing Sun with the earring.<\/p><p>Connect the TTP223 to 3.3 V and GND, and connect its signal pin to GPIO4 on the ESP32. Then run a wire from the sensor\u2019s \"antenna\" pad to one of the brass pillars on the motor. The idea is that the earring is electrically connected through the motor\u2019s gearbox to the touch sensor.<\/p><p>Of course changes are needed in software, but I replaced the software in step 5 with a version that should work with and without touch sensor.<\/p><p>When you tab the Sun, the orrery will wake up and perform its little dance.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step9/Upgrade-1-Touch/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 322,
+            "files": [
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "meridian_orrery_web_instr.ino",
+                    "modifiedDate": "2026-05-08 09:23:15.0",
+                    "downloadUrl": "https://content.instructables.com/FHP/IQTA/MOKJS9P9/FHPIQTAMOKJS9P9.ino",
+                    "id": "FHPIQTAMOKJS9P9"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "webinterface.png",
+                    "modifiedDate": "2026-05-08 10:46:20.0",
+                    "width": 2958,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2T/T4CS/MOKJSAKE/F2TT4CSMOKJSAKE.png",
+                    "imageNotes": [],
+                    "id": "F2TT4CSMOKJSAKE",
+                    "height": 1920
+                }
+            ],
+            "showUrl": "/Meridian-Orrery/step10/Upgrade-2-Web-Interface/",
+            "id": "SWDE5MCMOKJR9HY",
+            "title": "Upgrade #2... Web Interface",
+            "body": "<p>If you do not want to add the touch sensor upgrade, you can instead use this software update, which gives the orrery its own small web interface. From there you can see what the orrery is doing, reset it without touching it, or temporarily set it to any date you like, for example your birthday.<\/p><p>Download the much bigger code below. The code should work on any version of the orrery. To enable the web interface, uncomment the line:<\/p><blockquote>#define HAS_WEBSERVER<\/blockquote><p>near the beginning of the code. A little further down you can set<\/p><blockquote>#define WEB_USERNAME \"your_username\"<\/blockquote><blockquote>#define WEB_PASSWORD \"your_password\"<\/blockquote><p>You can also leave them empty, as I did, but then anyone within WiFi range can reset or move the orrery.<\/p><p>After uploading the code, search on your phone for the WiFi access point named \"Meridian Orrery\" and connect to it. The network does not provide internet access, which is normal. Then open a browser and go to:<\/p><blockquote>192.168.4.4<\/blockquote><p>The web interface should appear.<\/p><p>Most browsers allow you to add the page to your home screen. I recommend doing that, so you do not have to type the address every time. (More than 200 lines of code were used, just to give you a nice icon on your home screen.)<\/p><p>I do not recommend using Chrome for this interface, because its date picker only scrolls one month at a time, which makes changing years rather tedious. Firefox and Dolphin both work much better for this. In the image above you can see the Dolphin date selection interface. You do not need to make either browser your default browser; you can simply use one of them for the orrery and create the shortcut from there.<\/p><p>Even when using the shortcut, you still need to first connect your phone to the \"Meridian Orrery\" WiFi network before opening the page.<\/p><p><br><\/p><p>When you have suggestions for <strong>Step 11: upgrade #3<\/strong>, don't hesitate to leave a comment.<\/p>",
+            "url": "https://www.instructables.com/Meridian-Orrery/step10/Upgrade-2-Web-Interface/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "3d-printing",
+            "title": "3D Printing",
+            "type": "channel"
+        }],
+        "name": "workshop",
+        "title": "Workshop",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EFHGYTUMNGJWQ1Y",
+    "modifiedDate": "2026-07-07 10:32:50.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "orrery3.jpg",
+            "modifiedDate": "2026-05-31 04:08:50.0",
+            "width": 3984,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FKH/HU17/MPPQ3DP9/FKHHU17MPPQ3DP9.jpg",
+            "imageNotes": [],
+            "id": "FKHHU17MPPQ3DP9",
+            "height": 2953
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "orrery3.jpg",
+            "modifiedDate": "2026-05-31 04:05:19.0",
+            "width": 3984,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F72/NLTY/MPPQ3DM1/F72NLTYMPPQ3DM1.jpg",
+            "imageNotes": [],
+            "id": "F72NLTYMPPQ3DM1",
+            "height": 2953
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "orrery3.jpg",
+            "modifiedDate": "2026-05-31 04:03:31.0",
+            "width": 3984,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FFX/MA2X/MPPQ3DK1/FFXMA2XMPPQ3DK1.jpg",
+            "imageNotes": [],
+            "id": "FFXMA2XMPPQ3DK1",
+            "height": 2953
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "simplest orrery.jpg",
+            "modifiedDate": "2026-05-31 04:06:52.0",
+            "width": 3984,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FO9/2N42/MPPQ3DNZ/FO92N42MPPQ3DNZ.jpg",
+            "imageNotes": [],
+            "id": "FO92N42MPPQ3DNZ",
+            "height": 2953
+        }
+    ],
+    "suppliesFiles": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "soldering-iron.png",
+            "modifiedDate": "2026-04-25 14:18:48.0",
+            "width": 970,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FHJ/ELEE/MODBIXY2/FHJELEEMODBIXY2.png",
+            "imageNotes": [],
+            "id": "FHJELEEMODBIXY2",
+            "height": 728
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "stepper-motor.png",
+            "modifiedDate": "2026-04-25 14:28:08.0",
+            "width": 970,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FO1/9SOQ/MODBIYUO/FO19SOQMODBIYUO.png",
+            "imageNotes": [],
+            "id": "FO19SOQMODBIYUO",
+            "height": 728
+        }
+    ],
+    "status": "PUBLISHED",
+    "featuredDate": "2026-04-27 12:27:08.0"
+}
